@@ -44,6 +44,11 @@ sources:
   uri: https://www.digital.archives.go.jp/file/4064145
   glyphPreservation: preserved
   fixed: docs/sources/goshomei-1985-2.jpg SHA-256 40dfc77d9175abff7113ff7aa9b3226836764eb8da6cd888f26b269327541613; docs/sources/goshomei-1985-3.jpg SHA-256 d50a170c97f9cb495cbfba52c847c0d11104c1fd2631111a67ed9b8ed6d4ad2b
+- id: src-kanpo-19890217
+  kind: promulgation
+  title: 官報 第31号 平成元年2月17日 2頁（号数は欄外の表記のまま。官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-19890217-2.jpg SHA-256 cd98ff1b7c9e208ba8eaf3e7b232ff6d3189323439083b5dc54fbadc46912ad4
 - id: src-draft
   kind: other
   title: loj-spec hist-001 試作（下書き・仮置きのみ）
@@ -266,6 +271,84 @@ relations:
       locator: 2頁 本則
     verification:
       state: confirmed
+- id: rel-h1-5
+  type: amends
+  from:
+    id: 19890217-law-5
+    label: 平成元年法律第五号
+  promulgated:
+    state: date
+    value: '1989-02-17'
+    raw: 平成元年二月十七日
+    precision: day
+    evidence:
+    - source: src-kanpo-19890217
+      locator: 2頁 公布文の日付
+    verification:
+      state: confirmed
+  evidence:
+  - source: src-kanpo-19890217
+    locator: 2頁 本則
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第二条天皇誕生日の項を次のように改める。
+    effective:
+      state: derived
+      rule: 公布の日から
+      base:
+        state: date
+        value: '1989-02-17'
+        raw: 平成元年二月十七日
+        precision: day
+        evidence:
+        - source: src-kanpo-19890217
+          locator: 2頁 公布文の日付
+        verification:
+          state: confirmed
+      value: '1989-02-17'
+      raw: この法律は、公布の日から施行する。
+      evidence:
+      - source: src-kanpo-19890217
+        locator: 2頁 附則
+      verification:
+        state: confirmed
+    evidence:
+    - source: src-kanpo-19890217
+      locator: 2頁 本則
+    verification:
+      state: confirmed
+  - id: i2
+    scope:
+      text: 第二条勤労感謝の日の項の次に次のように加える。
+    effective:
+      state: derived
+      rule: 公布の日から
+      base:
+        state: date
+        value: '1989-02-17'
+        raw: 平成元年二月十七日
+        precision: day
+        evidence:
+        - source: src-kanpo-19890217
+          locator: 2頁 公布文の日付
+        verification:
+          state: confirmed
+      value: '1989-02-17'
+      raw: この法律は、公布の日から施行する。
+      evidence:
+      - source: src-kanpo-19890217
+        locator: 2頁 附則
+      verification:
+        state: confirmed
+    evidence:
+    - source: src-kanpo-19890217
+      locator: 2頁 本則
+    verification:
+      state: confirmed
 revisions:
 - id: ry273we4
   label: 制定（昭和23年9月28日官報正誤反映）
@@ -471,6 +554,59 @@ revisions:
     correctionsSurveyed:
       state: unsurveyed
       reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号の正誤は、官報情報検索サービスで検索して見つからなかった（2026年12月5日、枚方市立中央図書館）
+  status: active
+- id: bhg3a10x
+  label: 平成元年法律第5号による改正後
+  basedOn: xfa0tvfn
+  basis:
+  - relation: rel-h1-5
+    items:
+    - i1
+    - i2
+  effective:
+    state: derived
+    rule: 公布の日から
+    base:
+      state: date
+      value: '1989-02-17'
+      raw: 平成元年二月十七日
+      precision: day
+      evidence:
+      - source: src-kanpo-19890217
+        locator: 2頁 公布文の日付
+      verification:
+        state: confirmed
+    value: '1989-02-17'
+    raw: この法律は、公布の日から施行する。
+    evidence:
+    - source: src-kanpo-19890217
+      locator: 2頁 附則
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: src-kanpo-19480720
+      locator: 1コマ
+    - source: src-kanpo-19480928
+      locator: 2コマ 正誤（第二條八行「國民の」は「國の」）
+    - source: src-goshomei
+      locator: 2・3画像（字体の確認、GLYPH-06の3a）
+    - source: src-goshomei-s41-86
+      locator: 2画像 本則
+    - source: src-goshomei-s48-10
+      locator: 2画像 本則
+    - source: src-kanpo-19851227
+      locator: 2頁 本則
+    - source: src-kanpo-19890217
+      locator: 2頁 本則
+    glyphCheck: unverified
+    glyphNotes: versions/bhg3a10x/glyphs.yaml
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号・平成元年法律第5号の正誤は、官報情報検索サービスで検索して見つからなかった（2026年12月5日、枚方市立中央図書館）
   status: active
 coverage:
   state: unconfirmed
