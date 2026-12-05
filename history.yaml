@@ -94,6 +94,16 @@ sources:
   uri: https://www.kanpo.go.jp/old/20180620/20180620g00132/pdf/20180620g001320005.pdf
   glyphPreservation: preserved
   fixed: docs/sources/kanpo-20180620-g132-5.pdf SHA-256 da90fbedae7add8bdc99cbcc4557af42b76afdc13b57eee379e4df0702016441
+- id: src-ndl-hourei
+  kind: index
+  title: 国立国会図書館 日本法令索引 国民の祝日に関する法律（昭和23年法律第178号）の法令沿革（令和8年10月1日現在の法令データ。2026年12月5日閲覧）
+  uri: https://hourei.ndl.go.jp/simple/detail?lawId=0000040284
+  fixed: docs/sources/ndl-hourei-0000040284-2026-12-05.html SHA-256 c02689d7c3b2a36fe3448212419e863cfb12dbf779c0891af8ef646a0e573b03
+- id: src-egov-revisions
+  kind: egov
+  title: e-Gov法令API v2 法令履歴一覧 323AC1000000178（2026年12月5日取得）
+  uri: https://laws.e-gov.go.jp/api/2/law_revisions/323AC1000000178
+  fixed: docs/sources/egov-law-revisions-323AC1000000178-2026-12-05.json SHA-256 83c3991a657af7ea66cecae28f30865731eb16e99df5d60480b87e50e20e79da
 - id: src-draft
   kind: other
   title: loj-spec hist-001 試作（下書き・仮置きのみ）
@@ -1464,8 +1474,14 @@ revisions:
       reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号以後の改正と平成29年政令第302号の正誤は、官報情報検索サービスで「国民の祝日」と「正誤」を検索して見つからなかった（2026年12月5日、枚方市立中央図書館。利用者の報告）
   status: active
 coverage:
-  state: unconfirmed
+  state: confirmed
   surveyed:
-  - text: 旧リポジトリ（旧masterと旧not_entered_into_force）にある制定と改正11件を手がかりに、各改正の本文・公布日・施行日を官報（昭和41年・48年は御署名原本）で確かめて収録した（2026年11月〜12月）。e-Gov法令APIの現行の法令履歴ID（323AC1000000178_20200101_430AC1000000057）は、収録した最後の改正（平成30年法律第57号、2020年1月1日施行）と一致する。
-  knownGaps:
-  - text: 旧リポジトリにない改正の有無を、e-Govの法令履歴の全体や国立国会図書館の日本法令索引の法令沿革と照合していない。本文を改めずに特定の年の祝日を移す他の法律（平成三十二年東京オリンピック競技大会・東京パラリンピック競技大会特別措置法等）の特例は、本法の改正ではないので収録の対象外である。
+  - text: 日本法令索引の法令沿革は、本法の改正として11件（昭和41年法律第86号、昭和48年法律第10号、昭和60年法律第103号、平成元年法律第5号、平成7年法律第22号、平成10年法律第141号、平成13年法律第59号第一条、平成17年法律第43号、平成26年法律第43号、平成29年法律第63号附則第十条、平成30年法律第57号）を挙げ、廃止・失効の記録はない。収録した関係の11件と一つずつ一致する。
+    evidence:
+    - source: src-ndl-hourei
+      locator: 2. 法令沿革（11件）
+  - text: e-Gov法令APIの法令履歴は平成26年法律第43号以後の3件で、公布日と施行日は収録した関係と一致する。現行の版は平成30年法律第57号による改正（2020年1月1日施行）で、未施行の改正はない。
+    evidence:
+    - source: src-egov-revisions
+      locator: revisions（3件）
+  - text: 各改正の本文・公布日・施行日は、官報（昭和41年・48年は御署名原本）で確かめた。本文を改めずに特定の年の祝日を移す他の法律（平成三十二年東京オリンピック競技大会・東京パラリンピック競技大会特別措置法等）の特例は、本法の改正ではないので収録の対象外である。

@@ -149,5 +149,19 @@
     "sha256": "da90fbedae7add8bdc99cbcc4557af42b76afdc13b57eee379e4df0702016441",
     "retrieved": "2026-11-26",
     "note": "内閣府の官報サイト（インターネット版官報）の頁PDF。暗号化されているが文字のコピーは許可されている。本文はフォントを埋め込まないAdobe-Japan1のCIDで書かれている"
+  },
+  {
+    "file": "ndl-hourei-0000040284-2026-12-05.html",
+    "url": "https://hourei.ndl.go.jp/simple/detail?lawId=0000040284",
+    "sha256": "c02689d7c3b2a36fe3448212419e863cfb12dbf779c0891af8ef646a0e573b03",
+    "retrieved": "2026-12-05",
+    "note": "日本法令索引のシンプル表示の詳細ページ（法令沿革11件）をそのまま保存したもの"
+  },
+  {
+    "file": "egov-law-revisions-323AC1000000178-2026-12-05.json",
+    "url": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC1000000178",
+    "sha256": "83c3991a657af7ea66cecae28f30865731eb16e99df5d60480b87e50e20e79da",
+    "retrieved": "2026-12-05",
+    "note": "e-Gov法令API v2の法令履歴一覧の応答（3件）をそのまま保存したもの"
   }
 ]
