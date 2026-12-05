@@ -46,7 +46,7 @@ sources:
   fixed: docs/sources/goshomei-1985-2.jpg SHA-256 40dfc77d9175abff7113ff7aa9b3226836764eb8da6cd888f26b269327541613; docs/sources/goshomei-1985-3.jpg SHA-256 d50a170c97f9cb495cbfba52c847c0d11104c1fd2631111a67ed9b8ed6d4ad2b
 - id: src-kanpo-19890217
   kind: promulgation
-  title: 官報 第31号 平成元年2月17日 2頁（号数は欄外の表記のまま。官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
+  title: 官報 第31号 平成元年2月17日 2頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
   glyphPreservation: preserved
   fixed: docs/sources/kanpo-19890217-2.jpg SHA-256 cd98ff1b7c9e208ba8eaf3e7b232ff6d3189323439083b5dc54fbadc46912ad4
 - id: src-draft
