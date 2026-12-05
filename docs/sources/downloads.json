@@ -86,5 +86,12 @@
     "sha256": "cd98ff1b7c9e208ba8eaf3e7b232ff6d3189323439083b5dc54fbadc46912ad4",
     "retrieved": "2026-12-05",
     "note": "官報情報検索サービスの印刷（枚方市立中央図書館）を利用者がスキャンしたPDF（SHA-256 d88a16df5df4a429aaf994ea5936f9db003ee7ac2b1d5acbd879217e5833deec、5頁）の2頁目の画像を、再圧縮せずに取り出したもの（4677×6614、グレースケール）"
+  },
+  {
+    "file": "kanpo-19950308-7.jpg",
+    "url": null,
+    "sha256": "4d3f345c6ee4a174c34a68fe8bfbb8e67bd98fc8ae48d5bd582ac18d6cce9ac6",
+    "retrieved": "2026-12-05",
+    "note": "官報情報検索サービスの印刷（枚方市立中央図書館）を利用者がスキャンしたPDF（SHA-256 d88a16df5df4a429aaf994ea5936f9db003ee7ac2b1d5acbd879217e5833deec、5頁）の3頁目の画像を、再圧縮せずに取り出したもの（4677×6614、グレースケール）"
   }
 ]
