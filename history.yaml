@@ -76,6 +76,18 @@ sources:
   uri: https://www.kanpo.go.jp/old/20140530/20140530g00119/pdf/20140530g001190016.pdf
   glyphPreservation: preserved
   fixed: docs/sources/kanpo-20140530-g119-16.pdf SHA-256 7945c175a0f5ebed33b2d9d86cb51cecf6a1633b3af2027cafd5957193abb3ca
+- id: src-kanpo-20170616
+  kind: promulgation
+  title: 官報 号外第128号 平成29年6月16日 35・36頁（内閣府の官報サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20170616/20170616g00128/pdf/20170616g001280036.pdf
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-20170616-g128-35.pdf SHA-256 220e290cab8a3fc5633bffe22d481282d8a77c5af696369003db97146c68632c; docs/sources/kanpo-20170616-g128-36.pdf SHA-256 27dbba2c9b6d66198bbbd415aa8962c152ff5f83fa59575ca065c78fbc3ece2c
+- id: src-kanpo-20171213
+  kind: promulgation
+  title: 官報 第7163号 平成29年12月13日 1頁（内閣府の官報サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20171213/20171213h07163/pdf/20171213h071630001.pdf
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-20171213-h7163-1.pdf SHA-256 30ff9de8ff7b41d7bba84af7b499aae14594f1ebb17c567404384861def25afe
 - id: src-draft
   kind: other
   title: loj-spec hist-001 試作（下書き・仮置きのみ）
@@ -666,6 +678,108 @@ relations:
       locator: 16頁 本則
     verification:
       state: confirmed
+- id: rel-h29-63
+  type: amends
+  from:
+    id: 20170616-law-63
+    label: 平成二十九年法律第六十三号
+  promulgated:
+    state: date
+    value: '2017-06-16'
+    raw: 平成二十九年六月十六日
+    precision: day
+    evidence:
+    - source: src-kanpo-20170616
+      locator: 35頁 公布文の日付
+    verification:
+      state: confirmed
+  evidence:
+  - source: src-kanpo-20170616
+    locator: 36頁 附則第十条
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第二条中「春分の日　春分日　自然をたたえ、生物をいつくしむ。」を「天皇誕生日　二月二十三日　天皇の誕生日を祝う。　春分の日　春分日　自然をたたえ、生物をいつくしむ。」に改め
+    effective:
+      state: derived
+      rule: この法律の施行の日の翌日から
+      base:
+        state: date
+        value: '2019-04-30'
+        raw: 平成三十一年四月三十日
+        precision: day
+        delegation:
+          raw: この法律は、公布の日から起算して三年を超えない範囲内において政令で定める日から施行する。
+          evidence:
+          - source: src-kanpo-20170616
+            locator: 36頁 附則第一条本文
+        determinedBy:
+          record:
+            id: m8gga517xr
+            label: 平成二十九年政令第三百二号
+          evidence:
+          - source: src-kanpo-20171213
+            locator: 1頁 政令第三百二号「天皇の退位等に関する皇室典範特例法の施行期日は、平成三十一年四月三十日とする。」
+        evidence:
+        - source: src-kanpo-20171213
+          locator: 1頁 政令第三百二号
+        verification:
+          state: confirmed
+      value: '2019-05-01'
+      raw: 附則第十条及び第十一条の規定はこの法律の施行の日の翌日から施行する。
+      evidence:
+      - source: src-kanpo-20170616
+        locator: 36頁 附則第一条ただし書
+      verification:
+        state: confirmed
+    evidence:
+    - source: src-kanpo-20170616
+      locator: 36頁 附則第十条
+    verification:
+      state: confirmed
+  - id: i2
+    scope:
+      text: 「天皇誕生日　十二月二十三日　天皇の誕生日を祝う。」を削る。
+    effective:
+      state: derived
+      rule: この法律の施行の日の翌日から
+      base:
+        state: date
+        value: '2019-04-30'
+        raw: 平成三十一年四月三十日
+        precision: day
+        delegation:
+          raw: この法律は、公布の日から起算して三年を超えない範囲内において政令で定める日から施行する。
+          evidence:
+          - source: src-kanpo-20170616
+            locator: 36頁 附則第一条本文
+        determinedBy:
+          record:
+            id: m8gga517xr
+            label: 平成二十九年政令第三百二号
+          evidence:
+          - source: src-kanpo-20171213
+            locator: 1頁 政令第三百二号「天皇の退位等に関する皇室典範特例法の施行期日は、平成三十一年四月三十日とする。」
+        evidence:
+        - source: src-kanpo-20171213
+          locator: 1頁 政令第三百二号
+        verification:
+          state: confirmed
+      value: '2019-05-01'
+      raw: 附則第十条及び第十一条の規定はこの法律の施行の日の翌日から施行する。
+      evidence:
+      - source: src-kanpo-20170616
+        locator: 36頁 附則第一条ただし書
+      verification:
+        state: confirmed
+    evidence:
+    - source: src-kanpo-20170616
+      locator: 36頁 附則第十条
+    verification:
+      state: confirmed
 revisions:
 - id: ry273we4
   label: 制定（昭和23年9月28日官報正誤反映）
@@ -1169,6 +1283,83 @@ revisions:
     correctionsSurveyed:
       state: unsurveyed
       reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号以後の改正の正誤は、官報情報検索サービスで「国民の祝日」と「正誤」を検索して見つからなかった（2026年12月5日、枚方市立中央図書館。利用者の報告）
+  status: active
+- id: 9m198xvh
+  label: 平成29年法律第63号（天皇の退位等に関する皇室典範特例法）附則第十条による改正後
+  basedOn: y910yene
+  basis:
+  - relation: rel-h29-63
+    items:
+    - i1
+    - i2
+  effective:
+    state: derived
+    rule: この法律の施行の日の翌日から
+    base:
+      state: date
+      value: '2019-04-30'
+      raw: 平成三十一年四月三十日
+      precision: day
+      delegation:
+        raw: この法律は、公布の日から起算して三年を超えない範囲内において政令で定める日から施行する。
+        evidence:
+        - source: src-kanpo-20170616
+          locator: 36頁 附則第一条本文
+      determinedBy:
+        record:
+          id: m8gga517xr
+          label: 平成二十九年政令第三百二号
+        evidence:
+        - source: src-kanpo-20171213
+          locator: 1頁 政令第三百二号「天皇の退位等に関する皇室典範特例法の施行期日は、平成三十一年四月三十日とする。」
+      evidence:
+      - source: src-kanpo-20171213
+        locator: 1頁 政令第三百二号
+      verification:
+        state: confirmed
+    value: '2019-05-01'
+    raw: 附則第十条及び第十一条の規定はこの法律の施行の日の翌日から施行する。
+    evidence:
+    - source: src-kanpo-20170616
+      locator: 36頁 附則第一条ただし書
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: src-kanpo-19480720
+      locator: 1コマ
+    - source: src-kanpo-19480928
+      locator: 2コマ 正誤（第二條八行「國民の」は「國の」）
+    - source: src-goshomei
+      locator: 2・3画像（字体の確認、GLYPH-06の3a）
+    - source: src-goshomei-s41-86
+      locator: 2画像 本則
+    - source: src-goshomei-s48-10
+      locator: 2画像 本則
+    - source: src-kanpo-19851227
+      locator: 2頁 本則
+    - source: src-kanpo-19890217
+      locator: 2頁 本則
+    - source: src-kanpo-19950308
+      locator: 7頁 本則
+    - source: src-kanpo-19981021
+      locator: 12頁 本則
+    - source: src-kanpo-20010622
+      locator: 7頁 第一条
+    - source: src-kanpo-20050520
+      locator: 5頁 本則
+    - source: src-kanpo-20140530
+      locator: 16頁 本則
+    - source: src-kanpo-20170616
+      locator: 36頁 附則第十条
+    glyphCheck: unverified
+    glyphNotes: versions/9m198xvh/glyphs.yaml
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号以後の改正と平成29年政令第302号の正誤は、官報情報検索サービスで「国民の祝日」と「正誤」を検索して見つからなかった（2026年12月5日、枚方市立中央図書館。利用者の報告）
   status: active
 coverage:
   state: unconfirmed
