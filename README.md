@@ -1,15 +1,41 @@
 # 国民の祝日に関する法律
 
-制定時 `ry273we4`、昭和41年法律第86号による改正後 `gfah5dqe`、昭和48年法律第10号による改正後 `jq7hf9nx` の3版を収録します。正本ブランチはmainです。
+国民の祝日に関する法律（昭和二十三年法律第百七十八号）の制定時と、改正11件による改正後の版を収録します。最新の版は平成30年法律第57号による改正後（2020年1月1日施行）の `1n7ncr7s` です。正本ブランチはmainです。
 
-- [制定時の本則](versions/ry273we4/main.md)・[制定附則](versions/ry273we4/supplement.md)
-- [初回改正後の本則](versions/gfah5dqe/main.md)・[制定附則](versions/gfah5dqe/supplement.md)
-- [昭和48年改正後の本則](versions/jq7hf9nx/main.md)・[制定附則](versions/jq7hf9nx/supplement.md)
+## 収録している版
 
-各版の字体照合はunverified、収録範囲はunconfirmed、適用関係はunsurveyedです。昭和41年・昭和48年の改正は官報画像を入手できず御署名原本を使用しました。昭和60年以後の改正9件は未収録で、現行法の全文を提供するものではありません。
+| 版 | 内容 | 施行 | 原典 | 本則 | 記録 |
+|---|---|---|---|---|---|
+| `ry273we4` | 制定（昭和23年9月28日官報正誤反映） | 1948-07-20 | 官報 | [本則](versions/ry273we4/main.md) | [移行レビュー](docs/migration-review-2026-11-16.md) |
+| `gfah5dqe` | 昭和41年法律第86号による改正後（建国記念の日・敬老の日・体育の日） | 1966-06-25 | 御署名原本 | [本則](versions/gfah5dqe/main.md) | [試行時の調査記録](docs/rebuild-trial-2026-11-16.md) |
+| `jq7hf9nx` | 昭和48年法律第10号による改正後（振替休日） | 1973-04-12 | 御署名原本 | [本則](versions/jq7hf9nx/main.md) | [記録](docs/rebuild-s48-10-2026-11-18.md) |
+| `xfa0tvfn` | 昭和60年法律第103号による改正後（国民の休日） | 1985-12-27 | 官報 | [本則](versions/xfa0tvfn/main.md) | [記録](docs/rebuild-s60-103-2026-12-05.md) |
+| `bhg3a10x` | 平成元年法律第5号による改正後（みどりの日、天皇誕生日の変更） | 1989-02-17 | 官報 | [本則](versions/bhg3a10x/main.md) | [記録](docs/rebuild-h1-5-2026-12-05.md) |
+| `pdc0vvcf` | 平成7年法律第22号による改正後（海の日） | 1996-01-01 | 官報 | [本則](versions/pdc0vvcf/main.md) | [記録](docs/rebuild-h7-22-2026-12-05.md) |
+| `n4kvfkjm` | 平成10年法律第141号による改正後（成人の日・体育の日を第二月曜日に） | 2000-01-01 | 官報 | [本則](versions/n4kvfkjm/main.md) | [記録](docs/rebuild-h10-141-2026-12-05.md) |
+| `tqkdz939` | 平成13年法律第59号による改正後（海の日・敬老の日を第三月曜日に） | 2003-01-01 | 官報 | [本則](versions/tqkdz939/main.md) | [記録](docs/rebuild-h13-59-2026-12-05.md) |
+| `s6hdb8k1` | 平成17年法律第43号による改正後（昭和の日、みどりの日の移動、振替休日・国民の休日の要件） | 2007-01-01 | 官報 | [本則](versions/s6hdb8k1/main.md) | [記録](docs/rebuild-h17-43-2026-12-05.md) |
+| `y910yene` | 平成26年法律第43号による改正後（山の日） | 2016-01-01 | 官報 | [本則](versions/y910yene/main.md) | [記録](docs/rebuild-h26-43-2026-12-05.md) |
+| `9m198xvh` | 平成29年法律第63号（天皇の退位等に関する皇室典範特例法）附則第十条による改正後（天皇誕生日を二月二十三日に） | 2019-05-01 | 官報 | [本則](versions/9m198xvh/main.md) | [記録](docs/rebuild-h29-63-2026-12-05.md) |
+| `1n7ncr7s` | 平成30年法律第57号による改正後（スポーツの日） | 2020-01-01 | 官報 | [本則](versions/1n7ncr7s/main.md) | [記録](docs/rebuild-h30-57-2026-12-05.md) |
 
-[移行レビュー](docs/migration-review-2026-11-16.md)・[作業手順](docs/rebuild-plan.md)・[試行時の調査記録](docs/rebuild-trial-2026-11-16.md)・[昭和48年改正の記録](docs/rebuild-s48-10-2026-11-18.md)・[履歴](history.yaml)・[再構築報告](rebuild.yaml)。
+- 各版の制定附則は、版のディレクトリの`supplement.md`にあります。改正法の附則は版に含めず、施行の根拠として[履歴](history.yaml)の関係から参照します。
+- 括弧の中は、主な改正の内容の要約です。正確な改正の内容は、各版の本則と[履歴](history.yaml)の関係の`scope`を見てください。
+- 施行は、その版が効力を持ち始めた日です。平成29年法律第63号附則第十条は、特例法の施行の日（平成29年政令第302号により平成31年4月30日）の翌日から施行されました。
 
-[登録台帳](https://github.com/law-of-japan/loj-registry)は公開されています。固定参照にはmainに取り込まれたコミットの完全SHAを使用してください。
+## 原典と確認の状態
+
+- 昭和60年以後の改正は、官報で本文・公布日・施行日を確かめました。平成13年までは、官報情報検索サービスの印刷のスキャン（枚方市立中央図書館で2026年12月5日に印刷）、平成17年以後は内閣府の官報サイトの頁PDFです。
+- 昭和41年・昭和48年の改正は、官報画像を入手できなかったため、御署名原本から起こしました。
+- 各版の字体の照合（`glyphCheck`）は`unverified`です。昭和41年・昭和48年の改正の官報正誤を調べていないので、各版の正誤の調査（`correctionsSurveyed`）は`unsurveyed`です。昭和60年以後の改正の正誤は、官報情報検索サービスで検索して見つかりませんでした。
+- 収録範囲（`coverage`）は`unconfirmed`です。旧リポジトリにある改正はすべて収録しましたが、旧リポジトリにない改正の有無を、e-Govの法令履歴や国立国会図書館の日本法令索引と照合していません。
+- 適用関係（`applicability`）は`unsurveyed`です。
+- 本文を改めずに特定の年の祝日を移す他の法律（平成三十二年東京オリンピック競技大会・東京パラリンピック競技大会特別措置法等）の特例は、本法の改正ではないので収録していません。
+
+## 関連資料
+
+[履歴](history.yaml)・[再構築報告](rebuild.yaml)・[作業手順](docs/rebuild-plan.md)・[原典資料と取得の記録](docs/sources/downloads.json)。
+
+改正法と施行期日の政令は、[登録台帳](https://github.com/law-of-japan/loj-registry)に登録しています。固定参照にはmainに取り込まれたコミットの完全SHAを使用してください。
 
 旧本文・履歴は [master](https://github.com/law-of-japan/19480720-law-178/tree/master)、旧未施行ブランチは [not_entered_into_force](https://github.com/law-of-japan/19480720-law-178/tree/not_entered_into_force) に保持します。
