@@ -475,4 +475,4 @@ revisions:
 coverage:
   state: unconfirmed
   knownGaps:
-  - text: 昭和六十年法律第百三号以後の改正。旧masterの8件および旧not_entered_into_forceの平成三十年法律第五十七号を未収録。
+  - text: 平成元年法律第五号以後の改正。旧masterの7件および旧not_entered_into_forceの平成三十年法律第五十七号を未収録。
