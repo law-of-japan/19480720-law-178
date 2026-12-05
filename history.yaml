@@ -70,6 +70,12 @@ sources:
   uri: https://www.kanpo.go.jp/old/20050520/20050520g00109/pdf/20050520g001090005.pdf
   glyphPreservation: preserved
   fixed: docs/sources/kanpo-20050520-g109-5.pdf SHA-256 90916b20f7d29d87c205faed98dbbaee5092584d6fbcfa34738c99cf3f00c759
+- id: src-kanpo-20140530
+  kind: promulgation
+  title: 官報 号外第119号 平成26年5月30日 16頁（内閣府の官報サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20140530/20140530g00119/pdf/20140530g001190016.pdf
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-20140530-g119-16.pdf SHA-256 7945c175a0f5ebed33b2d9d86cb51cecf6a1633b3af2027cafd5957193abb3ca
 - id: src-draft
   kind: other
   title: loj-spec hist-001 試作（下書き・仮置きのみ）
@@ -620,6 +626,46 @@ relations:
       locator: 5頁 本則
     verification:
       state: confirmed
+- id: rel-h26-43
+  type: amends
+  from:
+    id: 20140530-law-43
+    label: 平成二十六年法律第四十三号
+  promulgated:
+    state: date
+    value: '2014-05-30'
+    raw: 平成二十六年五月三十日
+    precision: day
+    evidence:
+    - source: src-kanpo-20140530
+      locator: 16頁 公布文の日付
+    verification:
+      state: confirmed
+  evidence:
+  - source: src-kanpo-20140530
+    locator: 16頁 本則
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第二条海の日の項の次に次のように加える。
+    effective:
+      state: date
+      value: '2016-01-01'
+      raw: 平成二十八年一月一日
+      precision: day
+      evidence:
+      - source: src-kanpo-20140530
+        locator: 16頁 附則
+      verification:
+        state: confirmed
+    evidence:
+    - source: src-kanpo-20140530
+      locator: 16頁 本則
+    verification:
+      state: confirmed
 revisions:
 - id: ry273we4
   label: 制定（昭和23年9月28日官報正誤反映）
@@ -1068,6 +1114,58 @@ revisions:
       locator: 5頁 本則
     glyphCheck: unverified
     glyphNotes: versions/s6hdb8k1/glyphs.yaml
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号以後の改正の正誤は、官報情報検索サービスで「国民の祝日」と「正誤」を検索して見つからなかった（2026年12月5日、枚方市立中央図書館。利用者の報告）
+  status: active
+- id: y910yene
+  label: 平成26年法律第43号による改正後
+  basedOn: s6hdb8k1
+  basis:
+  - relation: rel-h26-43
+    items:
+    - i1
+  effective:
+    state: date
+    value: '2016-01-01'
+    raw: 平成二十八年一月一日
+    precision: day
+    evidence:
+    - source: src-kanpo-20140530
+      locator: 16頁 附則
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: src-kanpo-19480720
+      locator: 1コマ
+    - source: src-kanpo-19480928
+      locator: 2コマ 正誤（第二條八行「國民の」は「國の」）
+    - source: src-goshomei
+      locator: 2・3画像（字体の確認、GLYPH-06の3a）
+    - source: src-goshomei-s41-86
+      locator: 2画像 本則
+    - source: src-goshomei-s48-10
+      locator: 2画像 本則
+    - source: src-kanpo-19851227
+      locator: 2頁 本則
+    - source: src-kanpo-19890217
+      locator: 2頁 本則
+    - source: src-kanpo-19950308
+      locator: 7頁 本則
+    - source: src-kanpo-19981021
+      locator: 12頁 本則
+    - source: src-kanpo-20010622
+      locator: 7頁 第一条
+    - source: src-kanpo-20050520
+      locator: 5頁 本則
+    - source: src-kanpo-20140530
+      locator: 16頁 本則
+    glyphCheck: unverified
+    glyphNotes: versions/y910yene/glyphs.yaml
     correctionsSurveyed:
       state: unsurveyed
       reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号以後の改正の正誤は、官報情報検索サービスで「国民の祝日」と「正誤」を検索して見つからなかった（2026年12月5日、枚方市立中央図書館。利用者の報告）
