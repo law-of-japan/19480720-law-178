@@ -58,5 +58,26 @@
     "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101207265900/iiif/010805014344.jp2/full/max/0/native.jpg",
     "sha256": "9a8ef69494779af1be76ac181840698d12330196a5fd4b6db03feeb8756be6b2",
     "retrieved": "2026-11-18"
+  },
+  {
+    "file": "goshomei-1985-2.jpg",
+    "url": "https://www.digital.archives.go.jp/file/4064145",
+    "sha256": "40dfc77d9175abff7113ff7aa9b3226836764eb8da6cd888f26b269327541613",
+    "retrieved": "2026-11-26",
+    "note": "IIIFの画像URLは自動取得でHTTP 403のため、利用者がビューアーから保存（2画像、3307×2339。原寸6614×4677の半分）"
+  },
+  {
+    "file": "goshomei-1985-3.jpg",
+    "url": "https://www.digital.archives.go.jp/file/4064145",
+    "sha256": "d50a170c97f9cb495cbfba52c847c0d11104c1fd2631111a67ed9b8ed6d4ad2b",
+    "retrieved": "2026-11-26",
+    "note": "同上（3画像）"
+  },
+  {
+    "file": "kanpo-19851227-2.jpg",
+    "url": null,
+    "sha256": "553fd9b452d7df7d0d4621646ed60ed73a05f6ba3cbd0b018de0fc1e524986c4",
+    "retrieved": "2026-12-05",
+    "note": "官報情報検索サービスの印刷（枚方市立中央図書館）を利用者がスキャンしたPDF（SHA-256 d88a16df5df4a429aaf994ea5936f9db003ee7ac2b1d5acbd879217e5833deec、5頁）の1頁目の画像を、再圧縮せずに取り出したもの（4677×6614、グレースケール）"
   }
 ]

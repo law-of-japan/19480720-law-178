@@ -33,6 +33,17 @@ sources:
   uri: https://www.digital.archives.go.jp/file/689066
   glyphPreservation: preserved
   fixed: docs/sources/goshomei-1973-1.jpg SHA-256 58c47631b3bc0fd234dc7bac2d66b76f3dcf3f38d1141c46df842a611877c0b2; docs/sources/goshomei-1973-2.jpg SHA-256 9a8ef69494779af1be76ac181840698d12330196a5fd4b6db03feeb8756be6b2
+- id: src-kanpo-19851227
+  kind: promulgation
+  title: 官報 第17665号 昭和60年12月27日 2頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-19851227-2.jpg SHA-256 553fd9b452d7df7d0d4621646ed60ed73a05f6ba3cbd0b018de0fc1e524986c4
+- id: src-goshomei-s60-103
+  kind: promulgation
+  title: 国民の祝日に関する法律の一部を改正する法律・御署名原本・昭和六十年・第二巻・法律第一〇三号（国立公文書館 平２６内閣50105100）
+  uri: https://www.digital.archives.go.jp/file/4064145
+  glyphPreservation: preserved
+  fixed: docs/sources/goshomei-1985-2.jpg SHA-256 40dfc77d9175abff7113ff7aa9b3226836764eb8da6cd888f26b269327541613; docs/sources/goshomei-1985-3.jpg SHA-256 d50a170c97f9cb495cbfba52c847c0d11104c1fd2631111a67ed9b8ed6d4ad2b
 - id: src-draft
   kind: other
   title: loj-spec hist-001 試作（下書き・仮置きのみ）
@@ -201,6 +212,60 @@ relations:
       locator: 2画像 本則
     verification:
       state: confirmed
+- id: rel-s60-103
+  type: amends
+  from:
+    id: 19851227-law-103
+    label: 昭和六十年法律第百三号
+  promulgated:
+    state: date
+    value: '1985-12-27'
+    raw: 昭和六十年十二月二十七日
+    precision: day
+    evidence:
+    - source: src-kanpo-19851227
+      locator: 2頁 公布文の日付
+    - source: src-goshomei-s60-103
+      locator: 2画像 公布文の日付
+    verification:
+      state: confirmed
+  evidence:
+  - source: src-kanpo-19851227
+    locator: 2頁 本則
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第三条に次の一項を加える。
+    effective:
+      state: derived
+      rule: 公布の日から
+      base:
+          state: date
+          value: '1985-12-27'
+          raw: 昭和六十年十二月二十七日
+          precision: day
+          evidence:
+          - source: src-kanpo-19851227
+            locator: 2頁 公布文の日付
+          - source: src-goshomei-s60-103
+            locator: 2画像 公布文の日付
+          verification:
+            state: confirmed
+      value: '1985-12-27'
+      raw: この法律は、公布の日から施行する。
+      evidence:
+      - source: src-kanpo-19851227
+        locator: 2頁 附則
+      verification:
+        state: confirmed
+    evidence:
+    - source: src-kanpo-19851227
+      locator: 2頁 本則
+    verification:
+      state: confirmed
 revisions:
 - id: ry273we4
   label: 制定（昭和23年9月28日官報正誤反映）
@@ -354,6 +419,58 @@ revisions:
     correctionsSurveyed:
       state: unsurveyed
       reason: 官報（昭和48年4月12日）を入手していない（REB-05）
+  status: active
+- id: xfa0tvfn
+  label: 昭和60年法律第103号による改正後
+  basedOn: jq7hf9nx
+  basis:
+  - relation: rel-s60-103
+    items:
+    - i1
+  effective:
+    state: derived
+    rule: 公布の日から
+    base:
+        state: date
+        value: '1985-12-27'
+        raw: 昭和六十年十二月二十七日
+        precision: day
+        evidence:
+        - source: src-kanpo-19851227
+          locator: 2頁 公布文の日付
+        - source: src-goshomei-s60-103
+          locator: 2画像 公布文の日付
+        verification:
+          state: confirmed
+    value: '1985-12-27'
+    raw: この法律は、公布の日から施行する。
+    evidence:
+    - source: src-kanpo-19851227
+      locator: 2頁 附則
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: src-kanpo-19480720
+      locator: 1コマ
+    - source: src-kanpo-19480928
+      locator: 2コマ 正誤（第二條八行「國民の」は「國の」）
+    - source: src-goshomei
+      locator: 2・3画像（字体の確認、GLYPH-06の3a）
+    - source: src-goshomei-s41-86
+      locator: 2画像 本則
+    - source: src-goshomei-s48-10
+      locator: 2画像 本則
+    - source: src-kanpo-19851227
+      locator: 2頁 本則
+    glyphCheck: unverified
+    glyphNotes: versions/xfa0tvfn/glyphs.yaml
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号の正誤は、官報情報検索サービスで検索して見つからなかった（2026年12月5日、枚方市立中央図書館）
   status: active
 coverage:
   state: unconfirmed
