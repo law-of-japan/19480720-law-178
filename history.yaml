@@ -64,6 +64,12 @@ sources:
   title: 官報 号外第127号 平成13年6月22日 7頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
   glyphPreservation: preserved
   fixed: docs/sources/kanpo-20010622-7.jpg SHA-256 97b0e845cdb41ee773aaeeddee0a363c28bb654b033b5e97ed32d9b48a82d207
+- id: src-kanpo-20050520
+  kind: promulgation
+  title: 官報 号外第109号 平成17年5月20日 5頁（内閣府の官報サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20050520/20050520g00109/pdf/20050520g001090005.pdf
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-20050520-g109-5.pdf SHA-256 90916b20f7d29d87c205faed98dbbaee5092584d6fbcfa34738c99cf3f00c759
 - id: src-draft
   kind: other
   title: loj-spec hist-001 試作（下書き・仮置きのみ）
@@ -520,6 +526,100 @@ relations:
       locator: 7頁 第一条
     verification:
       state: confirmed
+- id: rel-h17-43
+  type: amends
+  from:
+    id: 20050520-law-43
+    label: 平成十七年法律第四十三号
+  promulgated:
+    state: date
+    value: '2005-05-20'
+    raw: 平成十七年五月二十日
+    precision: day
+    evidence:
+    - source: src-kanpo-20050520
+      locator: 5頁 公布文の日付
+    verification:
+      state: confirmed
+  evidence:
+  - source: src-kanpo-20050520
+    locator: 5頁 本則
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第二条みどりの日の項を次のように改める。
+    effective:
+      state: date
+      value: '2007-01-01'
+      raw: 平成十九年一月一日
+      precision: day
+      evidence:
+      - source: src-kanpo-20050520
+        locator: 5頁 附則
+      verification:
+        state: confirmed
+    evidence:
+    - source: src-kanpo-20050520
+      locator: 5頁 本則
+    verification:
+      state: confirmed
+  - id: i2
+    scope:
+      text: 第二条憲法記念日の項の次に次のように加える。
+    effective:
+      state: date
+      value: '2007-01-01'
+      raw: 平成十九年一月一日
+      precision: day
+      evidence:
+      - source: src-kanpo-20050520
+        locator: 5頁 附則
+      verification:
+        state: confirmed
+    evidence:
+    - source: src-kanpo-20050520
+      locator: 5頁 本則
+    verification:
+      state: confirmed
+  - id: i3
+    scope:
+      text: 第三条第二項中「あたるときは、その翌日」を「当たるときは、その日後においてその日に最も近い「国民の祝日」でない日」に改め
+    effective:
+      state: date
+      value: '2007-01-01'
+      raw: 平成十九年一月一日
+      precision: day
+      evidence:
+      - source: src-kanpo-20050520
+        locator: 5頁 附則
+      verification:
+        state: confirmed
+    evidence:
+    - source: src-kanpo-20050520
+      locator: 5頁 本則
+    verification:
+      state: confirmed
+  - id: i4
+    scope:
+      text: 同条第三項中「日曜日にあたる日及び前項に規定する休日にあたる日を除く。」を「「国民の祝日」でない日に限る。」に改める。
+    effective:
+      state: date
+      value: '2007-01-01'
+      raw: 平成十九年一月一日
+      precision: day
+      evidence:
+      - source: src-kanpo-20050520
+        locator: 5頁 附則
+      verification:
+        state: confirmed
+    evidence:
+    - source: src-kanpo-20050520
+      locator: 5頁 本則
+    verification:
+      state: confirmed
 revisions:
 - id: ry273we4
   label: 制定（昭和23年9月28日官報正誤反映）
@@ -918,6 +1018,59 @@ revisions:
     correctionsSurveyed:
       state: unsurveyed
       reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号から平成13年法律第59号までの改正の正誤は、官報情報検索サービスで検索して見つからなかった（2026年12月5日、枚方市立中央図書館）
+  status: active
+- id: s6hdb8k1
+  label: 平成17年法律第43号による改正後
+  basedOn: tqkdz939
+  basis:
+  - relation: rel-h17-43
+    items:
+    - i1
+    - i2
+    - i3
+    - i4
+  effective:
+    state: date
+    value: '2007-01-01'
+    raw: 平成十九年一月一日
+    precision: day
+    evidence:
+    - source: src-kanpo-20050520
+      locator: 5頁 附則
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: src-kanpo-19480720
+      locator: 1コマ
+    - source: src-kanpo-19480928
+      locator: 2コマ 正誤（第二條八行「國民の」は「國の」）
+    - source: src-goshomei
+      locator: 2・3画像（字体の確認、GLYPH-06の3a）
+    - source: src-goshomei-s41-86
+      locator: 2画像 本則
+    - source: src-goshomei-s48-10
+      locator: 2画像 本則
+    - source: src-kanpo-19851227
+      locator: 2頁 本則
+    - source: src-kanpo-19890217
+      locator: 2頁 本則
+    - source: src-kanpo-19950308
+      locator: 7頁 本則
+    - source: src-kanpo-19981021
+      locator: 12頁 本則
+    - source: src-kanpo-20010622
+      locator: 7頁 第一条
+    - source: src-kanpo-20050520
+      locator: 5頁 本則
+    glyphCheck: unverified
+    glyphNotes: versions/s6hdb8k1/glyphs.yaml
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号以後の改正の正誤は、官報情報検索サービスで「国民の祝日」と「正誤」を検索して見つからなかった（2026年12月5日、枚方市立中央図書館。利用者の報告）
   status: active
 coverage:
   state: unconfirmed
