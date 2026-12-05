@@ -142,5 +142,12 @@
     "sha256": "30ff9de8ff7b41d7bba84af7b499aae14594f1ebb17c567404384861def25afe",
     "retrieved": "2026-11-26",
     "note": "内閣府の官報サイト（インターネット版官報）の頁PDF。暗号化されているが文字のコピーは許可されている。本文はフォントを埋め込まないAdobe-Japan1のCIDで書かれている"
+  },
+  {
+    "file": "kanpo-20180620-g132-5.pdf",
+    "url": "https://www.kanpo.go.jp/old/20180620/20180620g00132/pdf/20180620g001320005.pdf",
+    "sha256": "da90fbedae7add8bdc99cbcc4557af42b76afdc13b57eee379e4df0702016441",
+    "retrieved": "2026-11-26",
+    "note": "内閣府の官報サイト（インターネット版官報）の頁PDF。暗号化されているが文字のコピーは許可されている。本文はフォントを埋め込まないAdobe-Japan1のCIDで書かれている"
   }
 ]

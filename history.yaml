@@ -88,6 +88,12 @@ sources:
   uri: https://www.kanpo.go.jp/old/20171213/20171213h07163/pdf/20171213h071630001.pdf
   glyphPreservation: preserved
   fixed: docs/sources/kanpo-20171213-h7163-1.pdf SHA-256 30ff9de8ff7b41d7bba84af7b499aae14594f1ebb17c567404384861def25afe
+- id: src-kanpo-20180620
+  kind: promulgation
+  title: 官報 号外第132号 平成30年6月20日 5頁（内閣府の官報サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20180620/20180620g00132/pdf/20180620g001320005.pdf
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-20180620-g132-5.pdf SHA-256 da90fbedae7add8bdc99cbcc4557af42b76afdc13b57eee379e4df0702016441
 - id: src-draft
   kind: other
   title: loj-spec hist-001 試作（下書き・仮置きのみ）
@@ -780,6 +786,46 @@ relations:
       locator: 36頁 附則第十条
     verification:
       state: confirmed
+- id: rel-h30-57
+  type: amends
+  from:
+    id: 20180620-law-57
+    label: 平成三十年法律第五十七号
+  promulgated:
+    state: date
+    value: '2018-06-20'
+    raw: 平成三十年六月二十日
+    precision: day
+    evidence:
+    - source: src-kanpo-20180620
+      locator: 5頁 公布文の日付
+    verification:
+      state: confirmed
+  evidence:
+  - source: src-kanpo-20180620
+    locator: 5頁 本則
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第二条体育の日の項を次のように改める。
+    effective:
+      state: date
+      value: '2020-01-01'
+      raw: 平成三十二年一月一日
+      precision: day
+      evidence:
+      - source: src-kanpo-20180620
+        locator: 5頁 附則第一項
+      verification:
+        state: confirmed
+    evidence:
+    - source: src-kanpo-20180620
+      locator: 5頁 本則
+    verification:
+      state: confirmed
 revisions:
 - id: ry273we4
   label: 制定（昭和23年9月28日官報正誤反映）
@@ -1357,6 +1403,62 @@ revisions:
       locator: 36頁 附則第十条
     glyphCheck: unverified
     glyphNotes: versions/9m198xvh/glyphs.yaml
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号以後の改正と平成29年政令第302号の正誤は、官報情報検索サービスで「国民の祝日」と「正誤」を検索して見つからなかった（2026年12月5日、枚方市立中央図書館。利用者の報告）
+  status: active
+- id: 1n7ncr7s
+  label: 平成30年法律第57号による改正後
+  basedOn: 9m198xvh
+  basis:
+  - relation: rel-h30-57
+    items:
+    - i1
+  effective:
+    state: date
+    value: '2020-01-01'
+    raw: 平成三十二年一月一日
+    precision: day
+    evidence:
+    - source: src-kanpo-20180620
+      locator: 5頁 附則第一項
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: src-kanpo-19480720
+      locator: 1コマ
+    - source: src-kanpo-19480928
+      locator: 2コマ 正誤（第二條八行「國民の」は「國の」）
+    - source: src-goshomei
+      locator: 2・3画像（字体の確認、GLYPH-06の3a）
+    - source: src-goshomei-s41-86
+      locator: 2画像 本則
+    - source: src-goshomei-s48-10
+      locator: 2画像 本則
+    - source: src-kanpo-19851227
+      locator: 2頁 本則
+    - source: src-kanpo-19890217
+      locator: 2頁 本則
+    - source: src-kanpo-19950308
+      locator: 7頁 本則
+    - source: src-kanpo-19981021
+      locator: 12頁 本則
+    - source: src-kanpo-20010622
+      locator: 7頁 第一条
+    - source: src-kanpo-20050520
+      locator: 5頁 本則
+    - source: src-kanpo-20140530
+      locator: 16頁 本則
+    - source: src-kanpo-20170616
+      locator: 36頁 附則第十条
+    - source: src-kanpo-20180620
+      locator: 5頁 本則
+    glyphCheck: unverified
+    glyphNotes: versions/1n7ncr7s/glyphs.yaml
     correctionsSurveyed:
       state: unsurveyed
       reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号以後の改正と平成29年政令第302号の正誤は、官報情報検索サービスで「国民の祝日」と「正誤」を検索して見つからなかった（2026年12月5日、枚方市立中央図書館。利用者の報告）
