@@ -59,6 +59,11 @@ sources:
   title: 官報 号外第216号 平成10年10月21日 12頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
   glyphPreservation: preserved
   fixed: docs/sources/kanpo-19981021-12.jpg SHA-256 98d17f4d45472c79a037abb2a039612fc18901b574a73e98d0d6730306a0ad3d
+- id: src-kanpo-20010622
+  kind: promulgation
+  title: 官報 号外第127号 平成13年6月22日 7頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-20010622-7.jpg SHA-256 97b0e845cdb41ee773aaeeddee0a363c28bb654b033b5e97ed32d9b48a82d207
 - id: src-draft
   kind: other
   title: loj-spec hist-001 試作（下書き・仮置きのみ）
@@ -457,6 +462,64 @@ relations:
       locator: 12頁 本則
     verification:
       state: confirmed
+- id: rel-h13-59
+  type: amends
+  from:
+    id: 20010622-law-59
+    label: 平成十三年法律第五十九号
+  promulgated:
+    state: date
+    value: '2001-06-22'
+    raw: 平成十三年六月二十二日
+    precision: day
+    evidence:
+    - source: src-kanpo-20010622
+      locator: 7頁 公布文の日付
+    verification:
+      state: confirmed
+  evidence:
+  - source: src-kanpo-20010622
+    locator: 7頁 第一条
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第二条海の日の項中「七月二十日」を「七月の第三月曜日」に改め
+    effective:
+      state: date
+      value: '2003-01-01'
+      raw: 平成十五年一月一日
+      precision: day
+      evidence:
+      - source: src-kanpo-20010622
+        locator: 7頁 附則（本文。第二条の規定のただし書は老人福祉法の改正）
+      verification:
+        state: confirmed
+    evidence:
+    - source: src-kanpo-20010622
+      locator: 7頁 第一条
+    verification:
+      state: confirmed
+  - id: i2
+    scope:
+      text: 同条敬老の日の項中「九月十五日」を「九月の第三月曜日」に改める。
+    effective:
+      state: date
+      value: '2003-01-01'
+      raw: 平成十五年一月一日
+      precision: day
+      evidence:
+      - source: src-kanpo-20010622
+        locator: 7頁 附則（本文。第二条の規定のただし書は老人福祉法の改正）
+      verification:
+        state: confirmed
+    evidence:
+    - source: src-kanpo-20010622
+      locator: 7頁 第一条
+    verification:
+      state: confirmed
 revisions:
 - id: ry273we4
   label: 制定（昭和23年9月28日官報正誤反映）
@@ -806,6 +869,55 @@ revisions:
     correctionsSurveyed:
       state: unsurveyed
       reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号から平成10年法律第141号までの改正の正誤は、官報情報検索サービスで検索して見つからなかった（2026年12月5日、枚方市立中央図書館）
+  status: active
+- id: tqkdz939
+  label: 平成13年法律第59号による改正後
+  basedOn: n4kvfkjm
+  basis:
+  - relation: rel-h13-59
+    items:
+    - i1
+    - i2
+  effective:
+    state: date
+    value: '2003-01-01'
+    raw: 平成十五年一月一日
+    precision: day
+    evidence:
+    - source: src-kanpo-20010622
+      locator: 7頁 附則（本文。第二条の規定のただし書は老人福祉法の改正）
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: src-kanpo-19480720
+      locator: 1コマ
+    - source: src-kanpo-19480928
+      locator: 2コマ 正誤（第二條八行「國民の」は「國の」）
+    - source: src-goshomei
+      locator: 2・3画像（字体の確認、GLYPH-06の3a）
+    - source: src-goshomei-s41-86
+      locator: 2画像 本則
+    - source: src-goshomei-s48-10
+      locator: 2画像 本則
+    - source: src-kanpo-19851227
+      locator: 2頁 本則
+    - source: src-kanpo-19890217
+      locator: 2頁 本則
+    - source: src-kanpo-19950308
+      locator: 7頁 本則
+    - source: src-kanpo-19981021
+      locator: 12頁 本則
+    - source: src-kanpo-20010622
+      locator: 7頁 第一条
+    glyphCheck: unverified
+    glyphNotes: versions/tqkdz939/glyphs.yaml
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号から平成13年法律第59号までの改正の正誤は、官報情報検索サービスで検索して見つからなかった（2026年12月5日、枚方市立中央図書館）
   status: active
 coverage:
   state: unconfirmed
