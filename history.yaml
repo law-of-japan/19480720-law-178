@@ -54,6 +54,11 @@ sources:
   title: 官報 号外第42号 平成7年3月8日 7頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
   glyphPreservation: preserved
   fixed: docs/sources/kanpo-19950308-7.jpg SHA-256 4d3f345c6ee4a174c34a68fe8bfbb8e67bd98fc8ae48d5bd582ac18d6cce9ac6
+- id: src-kanpo-19981021
+  kind: promulgation
+  title: 官報 号外第216号 平成10年10月21日 12頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-19981021-12.jpg SHA-256 98d17f4d45472c79a037abb2a039612fc18901b574a73e98d0d6730306a0ad3d
 - id: src-draft
   kind: other
   title: loj-spec hist-001 試作（下書き・仮置きのみ）
@@ -394,6 +399,64 @@ relations:
       locator: 7頁 本則
     verification:
       state: confirmed
+- id: rel-h10-141
+  type: amends
+  from:
+    id: 19981021-law-141
+    label: 平成十年法律第百四十一号
+  promulgated:
+    state: date
+    value: '1998-10-21'
+    raw: 平成十年十月二十一日
+    precision: day
+    evidence:
+    - source: src-kanpo-19981021
+      locator: 12頁 公布文の日付
+    verification:
+      state: confirmed
+  evidence:
+  - source: src-kanpo-19981021
+    locator: 12頁 本則
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第二条成人の日の項中「一月十五日」を「一月の第二月曜日」に改め
+    effective:
+      state: date
+      value: '2000-01-01'
+      raw: 平成十二年一月一日
+      precision: day
+      evidence:
+      - source: src-kanpo-19981021
+        locator: 12頁 附則
+      verification:
+        state: confirmed
+    evidence:
+    - source: src-kanpo-19981021
+      locator: 12頁 本則
+    verification:
+      state: confirmed
+  - id: i2
+    scope:
+      text: 同条体育の日の項中「十月十日」を「十月の第二月曜日」に改める。
+    effective:
+      state: date
+      value: '2000-01-01'
+      raw: 平成十二年一月一日
+      precision: day
+      evidence:
+      - source: src-kanpo-19981021
+        locator: 12頁 附則
+      verification:
+        state: confirmed
+    evidence:
+    - source: src-kanpo-19981021
+      locator: 12頁 本則
+    verification:
+      state: confirmed
 revisions:
 - id: ry273we4
   label: 制定（昭和23年9月28日官報正誤反映）
@@ -696,6 +759,53 @@ revisions:
     correctionsSurveyed:
       state: unsurveyed
       reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号・平成元年法律第5号・平成7年法律第22号の正誤は、官報情報検索サービスで検索して見つからなかった（2026年12月5日、枚方市立中央図書館）
+  status: active
+- id: n4kvfkjm
+  label: 平成10年法律第141号による改正後
+  basedOn: pdc0vvcf
+  basis:
+  - relation: rel-h10-141
+    items:
+    - i1
+    - i2
+  effective:
+    state: date
+    value: '2000-01-01'
+    raw: 平成十二年一月一日
+    precision: day
+    evidence:
+    - source: src-kanpo-19981021
+      locator: 12頁 附則
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: src-kanpo-19480720
+      locator: 1コマ
+    - source: src-kanpo-19480928
+      locator: 2コマ 正誤（第二條八行「國民の」は「國の」）
+    - source: src-goshomei
+      locator: 2・3画像（字体の確認、GLYPH-06の3a）
+    - source: src-goshomei-s41-86
+      locator: 2画像 本則
+    - source: src-goshomei-s48-10
+      locator: 2画像 本則
+    - source: src-kanpo-19851227
+      locator: 2頁 本則
+    - source: src-kanpo-19890217
+      locator: 2頁 本則
+    - source: src-kanpo-19950308
+      locator: 7頁 本則
+    - source: src-kanpo-19981021
+      locator: 12頁 本則
+    glyphCheck: unverified
+    glyphNotes: versions/n4kvfkjm/glyphs.yaml
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 昭和41年・昭和48年の官報正誤は官報を入手しておらず未調査（REB-05）。昭和60年法律第103号から平成10年法律第141号までの改正の正誤は、官報情報検索サービスで検索して見つからなかった（2026年12月5日、枚方市立中央図書館）
   status: active
 coverage:
   state: unconfirmed
