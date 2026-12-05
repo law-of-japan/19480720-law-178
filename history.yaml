@@ -700,4 +700,4 @@ revisions:
 coverage:
   state: unconfirmed
   knownGaps:
-  - text: 平成七年法律第二十二号以後の改正。旧masterの6件および旧not_entered_into_forceの平成三十年法律第五十七号を未収録。
+  - text: 平成十年法律第百四十一号以後の改正。旧masterの5件および旧not_entered_into_forceの平成三十年法律第五十七号を未収録。
