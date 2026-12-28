@@ -210,8 +210,10 @@ notes:
   offset: 0
   recorded: 政令で定める日
   kind: sourceEdit
-  description: 印刷の「二月十一日」を線で消し、手書きで「政令で定める日」と訂正。2画像で確認。手書きの字体は下書きの試作の字を仮置き。
+  description: 印刷の「二月十一日」を線で消し、手書きで「政令で定める日」と訂正。2画像で確認。官報の字句は「政令で定める日」で、訂正後の字句と一致する。
   evidence:
+  - source: src-kanpo-19660625
+    locator: 1頁 本則 建国記念の日の項
   - source: src-goshomei-s41-86
     locator: 2画像 建国記念の日の項
   - source: src-draft
