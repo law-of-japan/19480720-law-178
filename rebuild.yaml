@@ -5,12 +5,18 @@ legacy:
   repository: https://github.com/law-of-japan/19480720-law-178
   frozenAt: 09710a8ea128543b04627eb70e353b9675c27177
 sourceChecks:
+- source: src-kanpo-19660625
+  glyphPreservation: preserved
+  evidence:
+  - source: src-kanpo-19660625
+    locator: 1頁
+  note: 2026-12-28に枚方市立中央図書館で官報情報検索サービスから印刷した頁を、利用者がスキャンした画像を閲覧。昭和41年法律第86号の公布日・本則・附則第一項を確かめ、版の本文と字句が一致した。網点の印刷のため、細部の字体と項番号の幅は確定できない。同サービスで正誤を検索し、見つからなかった（利用者の報告）。
 - source: src-goshomei-s41-86
   glyphPreservation: preserved
   evidence:
   - source: src-goshomei-s41-86
     locator: 2画像
-  note: 2026-11-16取得画像を閲覧。取得URL・SHA-256・閲覧範囲はdocs/sources/downloads.jsonと調査記録に記載。字体全体の照合は未完了。 昭和41年6月25日官報号外第78号の画像は検索で入手できなかったため御署名原本を使用。官報字体・官報正誤は未確認。
+  note: 2026-11-16取得画像を閲覧。取得URL・SHA-256・閲覧範囲はdocs/sources/downloads.jsonと調査記録に記載。字体全体の照合は未完了。 2026-12-28に官報（src-kanpo-19660625）を入手して照合し、本文の根拠を官報に改めた。
 - source: src-goshomei
   glyphPreservation: preserved
   evidence:
@@ -35,12 +41,18 @@ sourceChecks:
   - source: src-kanpo-19480720
     locator: 1コマ
   note: 2026-11-16取得画像を閲覧。取得URL・SHA-256・閲覧範囲はdocs/sources/downloads.jsonと調査記録に記載。字体全体の照合は未完了。
+- source: src-kanpo-19730412
+  glyphPreservation: preserved
+  evidence:
+  - source: src-kanpo-19730412
+    locator: 2頁
+  note: 2026-12-28に枚方市立中央図書館で官報情報検索サービスから印刷した頁を、利用者がスキャンした画像を閲覧。昭和48年法律第10号の公布日・本則・附則第一項を確かめ、版の本文と字句が一致した。網点の印刷のため、細部の字体と項番号の幅は確定できない。同サービスで正誤を検索し、見つからなかった（利用者の報告）。
 - source: src-goshomei-s48-10
   glyphPreservation: preserved
   evidence:
   - source: src-goshomei-s48-10
     locator: 1・2画像
-  note: 2026-11-18取得画像を閲覧。取得URL・SHA-256・閲覧範囲はdocs/sources/downloads.jsonと調査記録に記載。字体全体の照合は未完了。 昭和48年4月12日の官報は国立国会図書館サーチで所蔵を確認したが、インターネット公開の画像がなく入手できなかったため御署名原本を使用。官報字体・官報正誤は未確認。
+  note: 2026-11-18取得画像を閲覧。取得URL・SHA-256・閲覧範囲はdocs/sources/downloads.jsonと調査記録に記載。字体全体の照合は未完了。 2026-12-28に官報（src-kanpo-19730412）を入手して照合し、本文の根拠を官報に改めた。
 - source: src-kanpo-19851227
   glyphPreservation: preserved
   evidence:

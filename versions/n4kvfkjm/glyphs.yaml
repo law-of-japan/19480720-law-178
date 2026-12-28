@@ -195,8 +195,10 @@ notes:
   offset: 0
   recorded: 政令で定める日
   kind: sourceEdit
-  description: 印刷の「二月十一日」を線で消し、手書きで「政令で定める日」と訂正。2画像で確認。手書きの字体は下書きの試作の字を仮置き。
+  description: 印刷の「二月十一日」を線で消し、手書きで「政令で定める日」と訂正。2画像で確認。官報の字句は「政令で定める日」で、訂正後の字句と一致する。
   evidence:
+  - source: src-kanpo-19660625
+    locator: 1頁 本則 建国記念の日の項
   - source: src-goshomei-s41-86
     locator: 2画像 建国記念の日の項
   - source: src-draft
@@ -264,11 +266,13 @@ notes:
   - ２
   basis: provisional
   evidence:
+  - source: src-kanpo-19730412
+    locator: 2頁 本則
   - source: src-goshomei-s48-10
     locator: 2画像 本則
   verification:
     state: unverified
-    reason: 御署名原本の活字の幅を確定できない。官報と未照合（REB-05）。第一項・附則の項番号の注記と同じく全角を仮置き。
+    reason: 官報情報検索サービスの印刷のスキャンと御署名原本では、縦組みの項番号の幅を確定できない。第一項・附則の項番号の注記と同じく全角を仮置き。
 - id: g-s48-2
   node: 19480720-law-178/main/article/3/paragraph/2
   offset: 6
@@ -279,11 +283,13 @@ notes:
   - 祝
   basis: unifiedDefault
   evidence:
+  - source: src-kanpo-19730412
+    locator: 2頁 本則
   - source: src-goshomei-s48-10
     locator: 2画像 本則
   verification:
     state: unverified
-    reason: 御署名原本の画像を参照。官報と未照合（REB-05）。
+    reason: 官報情報検索サービスの印刷のスキャンを参照。網点の印刷で細部の字体を確定できない。
 - id: g-s60-1
   node: 19480720-law-178/main/article/3/paragraph/3
   offset: 0
